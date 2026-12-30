@@ -347,7 +347,7 @@ Agentic-Data-Pipeline-Guardian/
 
 ### 1. Download the Project
 
-Download `Agentic-Data-Pipeline-Guardian-Submission.zip` from this repository and extract it.
+Download `Agentic-Data-Pipeline-Guardian-FINAL.zip` from this repository and extract it.
 
 Open the extracted project folder in VS Code or a terminal.
 
